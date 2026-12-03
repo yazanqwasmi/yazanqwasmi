@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Yazan%20Qwasmi&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Electrical%20Engineering%20%40%20McMaster%20%C2%B7%202027&descSize=18&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Yazan%20Qwasmi&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Electrical%20Engineering%20%40%20McMaster%20%C2%B7%&descSize=18&descAlignY=58" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=hardware+meets+intelligence;building+systems+that+matter;from+silicon+to+cloud)](https://git.io/typing-svg)
 
